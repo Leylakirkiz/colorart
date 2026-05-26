@@ -1,0 +1,16 @@
+# Virtual Environment
+venv/
+env/
+.env
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Generated/temp files
+temp.jpg
+palette.png
+ai_masterpiece.png
+ozel_tasarim.png
